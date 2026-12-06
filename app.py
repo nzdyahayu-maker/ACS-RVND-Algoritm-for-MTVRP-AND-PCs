@@ -13,7 +13,7 @@ def excel_round(val):
 
 # --- 1. KONFIGURASI HALAMAN & STATE ---
 st.set_page_config(
-    page_title="Algoritma ACS-RVND pada MTVRP AND-PCs oleh Dyah Ayu",
+    page_title="Algoritma ACS-RVND pada MTVRPPC Tipe AND oleh Dyah Ayu",
     page_icon="🚚",
     layout="wide",
     initial_sidebar_state="collapsed"
