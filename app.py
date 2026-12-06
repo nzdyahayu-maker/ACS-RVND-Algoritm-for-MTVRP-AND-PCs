@@ -1562,8 +1562,8 @@ else:
 
     # --- TAB 5: HASIL EFISIENSI ---
     with tab5:
-        st.subheader("Analisis Hasil Efisiensi (ACS vs ACS-RVND)")
-        st.caption("Perbandingan efisiensi jarak tempuh, biaya operasional, serta jumlah kendaraan yang terbentuk sebelum dan setelah perbaikan RVND.")
+        st.subheader("Analisis Perbandingan Hasil Perbandingan ACS dengan ACS-RVND")
+        st.caption("Perbandingan seilish jarak tempuh, biaya operasional, serta jumlah kendaraan yang terbentuk sebelum dan setelah perbaikan RVND.")
         if "acs_results" not in st.session_state or "rvnd_results" not in st.session_state:
             st.warning("Silakan selesaikan perhitungan pada Tab 'Proses ACS' dan Tab 'Perbaikan RVND' terlebih dahulu.")
         else:
@@ -1582,13 +1582,13 @@ else:
             cost_saved = acs_cost - rvnd_cost
             efficiency_pct = (dist_saved / acs_dist * 100) if acs_dist > 0 else 0.0
             st.markdown("---")
-            st.markdown("### <i class='fa-solid fa-chart-line'></i> Ringkasan Efisiensi Penghematan", unsafe_allow_html=True)
+            st.markdown("### <i class='fa-solid fa-chart-line'></i> Ringkasan Hasil Perbandingan", unsafe_allow_html=True)
             col_m1, col_m2, col_m3, col_m4, col_m5 = st.columns(5)
             col_m1.metric("Total Jarak ACS", f"{acs_dist} km", f"{len(acs_routes)} rute / {acs_veh} kend.")
             col_m2.metric("Total Jarak ACS-RVND", f"{rvnd_dist} km", f"-{dist_saved} km")
             col_m3.metric("Kendaraan Terbentuk", f"{rvnd_veh} unit", f"{len(rvnd_routes)} rute")
-            col_m4.metric("Persentase Efisiensi", f"{efficiency_pct:.2f} %")
-            col_m5.metric("Penghematan Biaya", f"Rp {cost_saved:,.0f}")
+            col_m4.metric("Persentase Selisih", f"{efficiency_pct:.2f} %")
+            col_m5.metric("Selisih Biaya", f"Rp {cost_saved:,.0f}")
             st.markdown("---")
             st.markdown("### <i class='fa-solid fa-chart-column'></i> Grafik Perbandingan Hasil Solusi Menggunakan Algoritma ACS dan ACS-RVND", unsafe_allow_html=True)
             col_bar1, col_bar2 = st.columns(2)
