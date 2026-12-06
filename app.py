@@ -122,7 +122,7 @@ st.markdown(f"""
 # ==========================================
 if st.session_state["page_state"] == "cover":
     st.title("🚚 Sistem Optimasi Rute Kendaraan (VRP)")
-    st.subheader("Multi Trip Vehicle Routing Problem with Precedence Constraint (MTVRP AND-PCs)")
+    st.subheader("Multi Trip Vehicle Routing Problem with AND Type Precedence Constraints (MTVRPPC Tipe AND)")
     st.divider()
     col1, col2, col3 = st.columns([1, 2, 1])
     with col2:
