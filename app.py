@@ -1616,7 +1616,7 @@ else:
                     y=[acs_cost, rvnd_cost],
                     text=[f"Rp {acs_cost:,.0f}", f"Rp {rvnd_cost:,.0f}"],
                     textposition='auto',
-                    marker_color=['#fd7e14', '#007bff'],,
+                    marker_color=['#fd7e14', '#007bff'],
                     width=0.4
                 ))
                 fig_bar_cost.update_layout(
