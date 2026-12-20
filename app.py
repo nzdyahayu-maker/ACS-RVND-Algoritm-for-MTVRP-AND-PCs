@@ -661,7 +661,7 @@ else:
                             cl = clusters_info[route_idx]
                             veh_id = (route_idx // p_limit_curr) + 1
                             trip_in_veh = (route_idx % p_limit_curr) + 1
-                            route_names = ["0"] + [f"P{node}" for node in cl["route"]] + ["0"]
+                            route_names = ["0"] + [no_to_name[node] for node in r] + ["0"]
                             route_str = " ➔ ".join(route_names)
                             with grid_cols[i]:
                                 st.markdown(f"""
@@ -1023,7 +1023,7 @@ else:
                             r = best_routes[route_idx]
                             veh_id = (route_idx // p_limit_curr) + 1
                             trip_in_veh = (route_idx % p_limit_curr) + 1
-                            route_names = ["0"] + [f"P{node}" for node in r] + ["0"]
+                            route_names = ["0"] + [no_to_name[node] for node in r] + ["0"]
                             route_str = " ➔ ".join(route_names)
                             r_load = sum(demand_dict[node] for node in r)
                             tot_load_all += r_load
@@ -1473,7 +1473,7 @@ else:
                             r = final_routes[route_idx]
                             veh_id = (route_idx // p_limit_curr) + 1
                             trip_in_veh = (route_idx % p_limit_curr) + 1
-                            route_names = ["0"] + [f"P{node}" for node in r] + ["0"]
+                            route_names = ["0"] + [no_to_name[node] for node in r] + ["0"]
                             route_str = " ➔ ".join(route_names)
                             r_load = sum(demand_dict[node] for node in r)
                             tot_load_all += r_load
